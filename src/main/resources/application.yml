@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: ${SPRING_APPLICATION_NAME}
+  config:
+    import: 'configserver:'
+  cloud:
+      config:
+          uri: ${SPRING_CLOUD_CONFIG_URI}
+logging:
+  level:
+    root: ${LOG_LEVEL:INFO}
+    '[com.cloudinsight.anomalyservicerw]': DEBUG
