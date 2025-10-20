@@ -1,4 +1,4 @@
-package com.cloudinsight.anomalyservicerw.anamalyservice;
+package com.cloudinsight.anomalyservicerw;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
