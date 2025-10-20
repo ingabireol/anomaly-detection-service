@@ -6,6 +6,7 @@ spring:
   cloud:
       config:
           uri: ${SPRING_CLOUD_CONFIG_URI}
+
 logging:
   level:
     root: ${LOG_LEVEL:INFO}
